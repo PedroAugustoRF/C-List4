@@ -1,0 +1,2 @@
+Não é possível usar Switch Case nesse exemplo pois Switch Case só trabalha com valores Inteiros e Caractere (Int e Char).
+No exemplo nós fazemos uma média aritmérica das 3 notas que pode dar um valor Real (Float) que não pode ser usado na estrutura Switch Case
